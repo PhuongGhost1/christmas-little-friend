@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102d2d">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Một bất ngờ nhỏ dành cho chị Anna, Giáng sinh 2026.">
+  <title>A Little Christmas Friend</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/winter-village.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E🎄%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div id="background" aria-hidden="true"><div class="back village"></div><div class="back cottage"></div><div class="shade"></div></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="rotate" role="dialog" aria-modal="true" aria-labelledby="rotate-title">
+    <div class="rotation-art" aria-hidden="true"><span class="phone"><i></i></span><span class="arc">↻</span></div>
+    <p class="eyebrow">A LITTLE CHRISTMAS FRIEND</p>
+    <h1 id="rotate-title">Chị Anna ơi...</h1>
+    <p>Chị xoay ngang điện thoại để<br>mở món quà nhỏ này nhé!</p>
+    <small>Nếu màn hình chưa xoay, chị hãy tắt khóa xoay màn hình.</small>
+    <span class="tiny-star">✦</span>
+  </div>
+  <main id="experience" class="experience" data-stage="0">
+    <header class="topbar"><span class="brand"><span class="star">✦</span> A Little Christmas Friend</span><button class="round" id="music" type="button" aria-label="Bật nhạc nền" aria-pressed="false" title="Bật/tắt nhạc">♪ <span id="music-label">Bật nhạc</span></button></header>
+    <section class="scene active" data-index="0">
+      <div class="copy intro">
+        <p class="eyebrow"><span class="hairline"></span> GIÁNG SINH 2026</p>
+        <h1>Merry<br>Christmas,<br><em>chị Anna Trần!</em></h1>
+        <p>Một món quà nhỏ, một người bạn nhỏ<br class="desktop-br"> và một chút ấm áp dành riêng cho chị.</p>
+        <button class="primary" id="start">Mở món quà <span>→</span></button>
+      </div>
+    </section>
+    <section class="scene" data-index="1" aria-hidden="true" inert>
+      <div class="copy story">
+        <p class="eyebrow">✦ &nbsp; MỘT ĐÊM GIÁNG SINH</p>
+        <h2>Giữa những ngày<br><em>cuối năm...</em></h2>
+        <p>Có một người bạn nhỏ đã chuẩn bị một chuyến đi đặc biệt để gặp chị.</p>
+        <span class="soft-note">Một điều bất ngờ đang đến...</span>
+      </div>
+    </section>
+    <section class="scene" data-index="2" aria-hidden="true" inert>
+      <div class="copy story">
+        <p class="eyebrow">✦ &nbsp; TEDDY ĐẾN RỒI!</p>
+        <h2>Xin chào,<br><em>chị Anna!</em></h2>
+        <p>Em là Teddy, người bạn nhỏ của chị. Em mang theo một lá thư từ một người muốn gửi chị vài lời chúc.</p>
+        <button class="primary" data-next>Mở thư của em <span>→</span></button>
+      </div>
+    </section>
+    <section class="scene letter-scene" data-index="3" aria-hidden="true" inert>
+      <article class="letter">
+        <div class="letter-head"><span>✦</span><span>CHRISTMAS LETTER · 2026</span><span>✦</span></div>
+        <h2>Gửi chị Anna Trần,</h2>
+        <div class="letter-body" tabindex="0">
+          <p>Giáng sinh này, em chúc chị có một mùa lễ thật an lành, ấm áp và tràn đầy niềm vui.</p>
+          <p>Em gửi chị một em gấu nhỏ như một người bạn đồng hành, thay cho lời nhắc rằng dù có bận rộn đến đâu, chị cũng đừng quên dành thời gian nghỉ ngơi và chăm sóc bản thân mình thật tốt nhé!</p>
+          <p>Mong rằng mỗi khi nhìn thấy em gấu này, chị sẽ có thêm một chút niềm vui và sự ấm áp, không chỉ trong mùa Giáng sinh mà cả những ngày sau đó.</p>
+          <p class="signature">Merry Christmas!<br><strong>Em Phương</strong></p>
+        </div>
+        <button class="letter-next" data-next>Tiếp tục cùng Teddy <span>→</span></button>
+      </article>
+    </section>
+    <section class="scene" data-index="4" aria-hidden="true" inert>
+      <div class="copy story">
+        <p class="eyebrow">✦ &nbsp; NHIỆM VỤ CỦA TEDDY</p>
+        <h2>Từ hôm nay,<br><em>chị có thêm một người bạn.</em></h2>
+        <p>Teddy sẽ nhắc chị đừng quên nghỉ ngơi, dành thời gian cho những điều mình thích và chăm sóc bản thân thật tốt nha!</p>
+        <button class="primary" data-next>Nhận lời chúc <span>→</span></button>
+      </div>
+    </section>
+    <section class="scene" data-index="5" aria-hidden="true" inert>
+      <div class="copy finale">
+        <p class="eyebrow"><span class="hairline"></span> GIÁNG SINH 2026</p>
+        <h2>Mong chị luôn<br><em>bình an &amp; vui vẻ.</em></h2>
+        <p>Chúc chị một mùa Giáng sinh thật đẹp.<br>Và nhớ chăm sóc bản thân mình nhé!</p>
+        <p class="ending-signature">Gửi chị một chút ấm áp,<br><strong>Em Phương.</strong></p>
+        <button class="secondary" id="replay">↺ &nbsp; Xem lại món quà</button>
+      </div>
+    </section>
+    <footer class="controls" id="controls">
+      <button class="nav" id="prev" aria-label="Cảnh trước">‹</button>
+      <div class="progress" id="progress" aria-label="Tiến trình"></div>
+      <button class="nav" id="next" aria-label="Cảnh tiếp theo">›</button>
+      <span class="page-count" id="page-count">01 / 06</span>
+    </footer>
+  </main>
+  <audio id="piano" src="assets/christmas-piano.mp3" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
